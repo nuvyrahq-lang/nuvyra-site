@@ -1,7 +1,7 @@
-# AI receptionist website
+# Nuvyra AI website
 
 ## Before going live
-1. In `js/main.js`, set your email, Instagram URL, YouTube ID and Formspree endpoint.
+1. In `js/main.js`, set your email, Instagram URL and Formspree endpoint.
 2. Replace `you@example.com` in `contact.html` too (shown if JavaScript is off).
 3. Send a test enquiry and check that it arrives.
 4. In `package.html`, search for "TODO" and replace `https://buy.stripe.com/YOUR_PAYMENT_LINK` with your checkout link.

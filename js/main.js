@@ -1,6 +1,5 @@
-// ===== EDIT THESE FOUR SETTINGS =====
+// ===== EDIT THESE THREE SETTINGS =====
 const CONFIG = {
-  youtubeId: "",   // the part after youtu.be/ or watch?v=
   instagramUrl: "https://www.instagram.com/",
   email: "you@example.com",
   formEndpoint: "https://formspree.io/f/YOUR_FORM_ID"
@@ -13,17 +12,6 @@ document.querySelectorAll("[data-email]").forEach(a => {
   a.textContent = CONFIG.email;
 });
 document.querySelectorAll("[data-instagram]").forEach(a => a.href = CONFIG.instagramUrl);
-
-// Demo video: replaces the thumbnail once an ID is set
-const demo = document.getElementById("demo");
-if (demo && CONFIG.youtubeId) {
-  const frame = document.createElement("iframe");
-  frame.src = "https://www.youtube-nocookie.com/embed/" + CONFIG.youtubeId;
-  frame.title = "Demo video";
-  frame.allow = "encrypted-media; picture-in-picture";
-  frame.allowFullscreen = true;
-  demo.replaceChildren(frame);
-}
 
 // Enquiry form: uses Formspree, or opens an email if not set up yet
 const form = document.getElementById("enquiry");
