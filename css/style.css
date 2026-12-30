@@ -56,3 +56,15 @@ form .btn{margin-top:1rem;justify-self:start}
 footer{border-top:1px solid var(--line);padding-block:2rem;font-size:1rem}
 @media (max-width:32rem){.btn.big{display:block}.panel{padding:1.3rem}section{margin-block:3.5rem}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Footer policy links */
+footer .legal-links{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+/* Policy pages: white and easy to read */
+body.legal{background:#fff;color:#1c2430;color-scheme:light;font-family:system-ui,sans-serif;font-size:1.0625rem}
+body.legal::before{display:none}
+.legal header,.legal main,.legal footer{max-width:44rem;margin:0 auto;padding:1.25rem}
+.legal a{color:#0b5cad}
+.legal h1{font-size:2.2rem;background:none;color:#1c2430;margin-bottom:.3rem}
+.legal h2{font-size:1.25rem;margin-top:2rem}
+.legal .meta,.legal footer{color:#566172}
+.legal footer{font-size:.95rem;border-top-color:#d9dee5}
+@media print{.legal header,.legal footer{display:none}}

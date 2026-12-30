@@ -1,7 +1,7 @@
 // ===== EDIT THESE THREE SETTINGS =====
 const CONFIG = {
   instagramUrl: "https://www.instagram.com/",
-  email: "you@example.com",
+  email: "nuvyra.hq@gmail.com",
   formEndpoint: "https://formspree.io/f/YOUR_FORM_ID"
 };
 // ====================================
